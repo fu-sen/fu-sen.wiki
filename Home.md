@@ -8,6 +8,8 @@ I was building GitHub Pages, but instead decided to substitute Special repositor
 
 It's easy for me to migrate this wiki to a static site generator. I'm making this in Markdown.
 
+This Wiki can only be edited by me. If you have any questions about this Wiki, please post to [Discussions](https://github.com/fu-sen/fu-sen/discussions).
+
 ___
 
 ## 日本語 Japanese
