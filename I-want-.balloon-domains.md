@@ -1,6 +1,6 @@
 # I want .balloon domains 🎈
 
-![test](https://imgs.bal.ovh/fu-sen/balloon-domain.jpg)
+![test](https://i.balloon.net.eu.org/balloon-domain.jpg)
 
 I like balloons.
 
