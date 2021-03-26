@@ -19,7 +19,8 @@ ___
 
 ### Do you have money?
 
-No. I do business personally, but I haven't succeeded.
+No. I do business personally, but I haven't succeeded.\
+That's why I put this text on the GitHub Wiki.
 
 ### I'm a registry Can you help me?
 
