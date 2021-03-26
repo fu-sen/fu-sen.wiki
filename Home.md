@@ -23,7 +23,7 @@ There is a Japanese version with the same idea as this Wiki. But it is called "c
 
 ___
 
-## 🎈😍
+## 🎈😍 from Japan to World
 
 <!--
 Don't have your language? Please tell me in Discussions.
@@ -141,3 +141,5 @@ The order is Japanese Katakana Aiueo. (日本語 カタカナ アイウエオ順
 <!-- ルーマニア語             -->Îmi plac baloanele
 <!-- ルクセンブルグ語         -->Ech hu gär Ballonen
 <!-- ロシア語                 -->Я люблю воздушные шары
+
+I am in the host country of TOKYO 2020 and OSAKA, KANSAI EXPO 2025.
