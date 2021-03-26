@@ -32,6 +32,7 @@ The order is Japanese Katakana Aiueo. (日本語 カタカナ アイウエオ順
 語=ゴ=word
 -->
 
+<p>
 <!-- アイスランド語           -->Mér líkar við blöðrur
 <!-- アイルランド語           -->Is maith liom balúin
 <!-- アゼルバイジャン語       -->Balonları sevirəm
@@ -141,5 +142,6 @@ The order is Japanese Katakana Aiueo. (日本語 カタカナ アイウエオ順
 <!-- ルーマニア語             -->Îmi plac baloanele
 <!-- ルクセンブルグ語         -->Ech hu gär Ballonen
 <!-- ロシア語                 -->Я люблю воздушные шары
+</p>
 
 I am in the host country of TOKYO 2020 and OSAKA, KANSAI EXPO 2025.
