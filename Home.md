@@ -4,7 +4,7 @@
 
 Projects in the Special repository only use [README](https://github.com/fu-sen/fu-sen). I thought it would be best to create my personal [discussions](https://github.com/fu-sen/fu-sen/discussions) and this wiki.
 
-It is written primarily in English and provides information that more people can get hints at.
+I was building GitHub Pages, but instead decided to substitute Special repository and Wiki. It can be updated quickly on the web without Git interaction.  That was ideal for me. 💻😄
 
 ___
 
