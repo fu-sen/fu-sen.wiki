@@ -144,4 +144,4 @@ The order is Japanese Katakana Aiueo. (日本語 カタカナ アイウエオ順
 <!-- ロシア語                 -->Я люблю воздушные шары
 </p>
 
-I am in the host country of TOKYO 2020 and OSAKA, KANSAI EXPO 2025.
+I am in the host country of `Tokyo 2020` and `EXPO 2025 Osaka, Kansai, Japan`.
