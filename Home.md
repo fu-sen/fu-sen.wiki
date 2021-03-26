@@ -1,4 +1,4 @@
-# 🎈 BALLOON｜FU-SEN Wiki
+## 🎈 BALLOON｜FU-SEN Wiki
 
 ![🎈 BALLOON｜FU-SEN](https://i.balloon.net.eu.org/1280x640.jpg)
 
