@@ -6,7 +6,7 @@ Projects in the Special repository only use [README](https://github.com/fu-sen/f
 
 I was building GitHub Pages, but instead decided to substitute Special repository and Wiki. It can be updated quickly on the web without Git interaction.  This is ideal for me. 💻😄
 
-It's easy for me to migrate this wiki to a static site generator. I'm making this in Markdown.
+I'm using Markdown here, so it's easy for me to move to a static site generator later.
 
 This Wiki can only be edited by me. If you have any questions about this Wiki, please post to [Discussions](https://github.com/fu-sen/fu-sen/discussions).
 
@@ -26,9 +26,7 @@ ___
 ## 🎈😍
 
 <!--
-Don't have your language?
-I would love to reach out to more people,
-so I welcome issues and pull requests. 👍
+Don't have your language? Please tell me in Discussions.
 
 The order is Japanese Katakana Aiueo. (日本語 カタカナ アイウエオ順)
 語=ゴ=word
