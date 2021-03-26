@@ -12,7 +12,7 @@ ___
 
 [複合コンテンツ | ふうせん🎈 FU-SEN](https://balloon.asia/content/)
 
-There is a Japanese version with the same idea as this Wiki. But it is called "composite content". That's because:
+There is a Japanese version with the same idea as this Wiki. But it is called "composite contents". That's because:
 
 - I'm not using the Wiki system here. I'm using [Hugo](https://gohugo.io/).
 - The expression of ”Wiki" is based on the image of "Wikipedia". I wanted to get rid of the Wikipedia image.
