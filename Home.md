@@ -1,5 +1,7 @@
 # 🎈 BALLOON｜FU-SEN Wiki
 
+![🎈 BALLOON｜FU-SEN](https://imgs.bal.ovh/1280x640.jpg)
+
 Projects in the Special repository only use [README](https://github.com/fu-sen/fu-sen). I thought it would be best to create my personal [discussions](https://github.com/fu-sen/fu-sen/discussions) and this wiki.
 
 It is written primarily in English and provides information that more people can get hints at.
