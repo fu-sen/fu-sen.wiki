@@ -4,6 +4,8 @@ Projects in the Special repository only use [README](https://github.com/fu-sen/f
 
 It is written primarily in English and provides information that more people can get hints at.
 
+___
+
 ## 日本語 Japanese
 
 [複合コンテンツ | ふうせん🎈 FU-SEN](https://balloon.asia/content/)
