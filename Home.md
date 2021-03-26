@@ -6,6 +6,8 @@ Projects in the Special repository only use [README](https://github.com/fu-sen/f
 
 I was building GitHub Pages, but instead decided to substitute Special repository and Wiki. It can be updated quickly on the web without Git interaction.  This is ideal for me. 💻😄
 
+It's easy for me to migrate this wiki to a static site generator. I'm making this in Markdown.
+
 ___
 
 ## 日本語 Japanese
