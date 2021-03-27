@@ -44,7 +44,7 @@ Hina ningyo=ひな にんぎょう=雛 人形. We will decorate it at the Doll's
 ### 🏮 Lantern
 
 Cho chin=ちょうちん. You can see it at the entrance of a Japanese bar.\
-🍶←This is a container for Japanese sake (酒)
+🍶←This is a container for Japanese sake (酒)\
 or you can also see it as a souvenir from the Japanese region.
 
 ### 🗼 Tokyo tower
