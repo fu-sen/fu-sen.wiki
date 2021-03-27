@@ -17,6 +17,8 @@ There is a Bootswatch theme in MkDocs.
 [🔗 MkDocs](https://www.mkdocs.org/)\
 🔗 <https://github.com/mkdocs/mkdocs-bootswatch>
 
+[🎈 Strapdown.js | ふうせん🎈 FU-SEN](https://balloon.asia/strapdown.js/) - 🗾 日本語情報
+
 ___
 
 ## Original Strapdown.js
