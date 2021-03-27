@@ -47,9 +47,9 @@ ___
 
 ## Facebook
 
-Facebook group `IchigoJam-FAN` is mainly for Japanese:
+Facebook group `IchigoJam-FAN` is mainly for Japanese:\
 🔗 <https://www.facebook.com/groups/ichigojam/>
 
-The IchigoJam administrator has a separate `IchigoJam-FAN@en`:
+The IchigoJam administrator has a separate `IchigoJam-FAN@en`:\
 🔗 <https://www.facebook.com/groups/ichigojamfan>
 
