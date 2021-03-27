@@ -23,7 +23,7 @@ There is a Japanese version with the same idea as this Wiki. But it is called "c
 
 ___
 
-## 🎈😍 from Japan to World
+## 🎈😍 from 🗾Japan to 🌏World
 
 <!--
 Don't have your language? Please tell me in Discussions.
