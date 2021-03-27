@@ -12,7 +12,7 @@ This Wiki can only be edited by me. If you have any questions about this Wiki, p
 
 ___
 
-## 日本語 Japanese
+## 🗾 日本語 Japanese
 
 [複合コンテンツ | ふうせん🎈 FU-SEN](https://balloon.asia/content/)
 
