@@ -43,6 +43,8 @@ This port listens to 80. For example `fly.toml`:
 
 ## Hugo + Caddy v2
 
+The latest version of Hugo at the time of build is used.
+
 ```
 FROM klakegg/hugo:onbuild AS hugo
 FROM caddy:alpine
