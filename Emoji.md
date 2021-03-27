@@ -1,4 +1,6 @@
-Emoji=絵文字. Divide this further: E=絵=Picture, Moji=文字=Text.
+Emoji=絵文字. Divide this further: E=絵=Picture, Moji=文字=Text.\
+It was originally introduced on Japanese mobile phones.\
+It was adopted by Unicode and is now used around the world. 📱🌏💻
 
 I'm very happy that the balloon are in the letters. 🎈😄
 
@@ -70,4 +72,3 @@ or you can also see it as a souvenir from the Japanese region.
 ### 🗾 Japan
 
 日本. There are national flags of each country in pictograms, Japan has more terrain. 
-👛🍱📟
