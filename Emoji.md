@@ -71,4 +71,4 @@ or you can also see it as a souvenir from the Japanese region.
 
 ### 🗾 Japan
 
-日本. There are national flags of each country in pictograms, Japan has more terrain. 
+日本. There are national flags of each country in pictograms, There is also Japanese terrain.
