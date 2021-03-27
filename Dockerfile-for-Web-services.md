@@ -98,7 +98,7 @@ This port listens to 80. For example `fly.toml`:
   protocol = "tcp"
 ```
 
-## Built-in web server
+## PHP Built-in web server
 
 **Not recommended for public web**
 
