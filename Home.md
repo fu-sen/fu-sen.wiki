@@ -14,7 +14,7 @@ ___
 
 ## 🗾 日本語 Japanese
 
-[複合コンテンツ | ふうせん🎈 FU-SEN](https://balloon.asia/content/)
+[🎈 複合コンテンツ | ふうせん🎈 FU-SEN](https://balloon.asia/content/)
 
 There is a Japanese version with the same idea as this Wiki. But it is called "composite contents". That's because:
 
