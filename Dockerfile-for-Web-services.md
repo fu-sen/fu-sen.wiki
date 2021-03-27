@@ -65,7 +65,7 @@ This port listens to 80. For example `fly.toml`:
   protocol = "tcp"
 ```
 
-## MkDocs + caddy v2
+## MkDocs + Caddy v2
 
 ```
 FROM python:3-slim as mkdocs
@@ -117,4 +117,3 @@ COPY ./public_html/ /var/www/html/
 RUN sed -i 's/80/8080/g' /etc/apache2/sites-available/000-default.conf /etc/apache2/ports.conf
 RUN mv "$PHP_INI_DIR/php.ini-development" "$PHP_INI_DIR/php.ini"
 ```
-
