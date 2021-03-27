@@ -3,7 +3,8 @@
 It's one of the web services I like and use.
 
 - **No sites and bandwidth limits**
-- Simply deploy a static site with CLI commands. There is nothing extra (Surge administrator is separating the [🔗 Harp](http://harpjs.com/))
+- Simply deploy a static site with CLI commands. There is nothing extra\
+(Surge administrator is separating the [🔗 Harp](http://harpjs.com/))
 - Configure servers around the world. So-called CDN
 
 [🎈 Surge（surge.sh）| ふうせん🎈 FU-SEN](https://balloon.asia/surge/) - 🗾 日本語情報
@@ -23,11 +24,6 @@ Make sure the `surge` is installed:
 ```
 surge --help
 ```
-
-___
-
-## 
-
 ___
 
 ## How to use
