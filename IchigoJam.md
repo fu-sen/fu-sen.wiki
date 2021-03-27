@@ -20,7 +20,7 @@ Of course, you can also display it on the screen to create games and enjoy it.
 
 ___
 
-## Ichigojam web
+## IchigoJam web
 
 🔗 <https://fukuno.jig.jp/app/IchigoJam/>
 
