@@ -82,6 +82,14 @@ If you use `Caddyfile`, Add line:
 COPY ./Caddyfile /etc/caddy/Caddyfile
 ```
 
+Line up the pip packages in `requirements.txt`:
+
+```
+mkdocs
+mkdocs-bootswatch
+mkdocs-minify-plugin
+```
+
 This port listens to 80. For example `fly.toml`:
 
 ```
