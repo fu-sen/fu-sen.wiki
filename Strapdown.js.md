@@ -11,6 +11,12 @@ It differs from other Marked parsers in that it applies the Bootstrap and Bootsw
 [🔗 Bootstrap](https://getbootstrap.com/)\
 [🔗 Bootswatch](https://bootswatch.com/)
 
+If you want to build and publish a decent website, you should now use a static site generator.\
+There is a Bootswatch theme in MkDocs.
+
+[🔗 MkDocs](https://www.mkdocs.org/)\
+🔗 <https://github.com/mkdocs/mkdocs-bootswatch>
+
 ___
 
 ## Original Strapdown.js
