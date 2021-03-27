@@ -65,7 +65,8 @@ ___
 
 **The EU.org registration is manually approved by the administrator. So you have to wait patiently to be registered.**
 
-I have registered `balloon.net.eu.org` and have also set up subdomains. (You see it on my GitHub project) That is the workaround.
+I have registered `balloon.net.eu.org` and have also set up subdomains. (You see it on my GitHub project)\
+That is the workaround.
 
 ___
 
