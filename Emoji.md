@@ -6,23 +6,23 @@ I'm very happy that the balloon are in the letters. 🎈😄
 
 ### 👘 Kimono
 
-着物。Japanese clothes. Currently, Japanese people wear the same clothes as you,\
+着物. Japanese clothes. Currently, Japanese people wear the same clothes as you,\
 (👕👖👗 Shirts, pants, suits or dresses)\
 so they don't wear much.
 
 ### 🥢 Hashi
 
-箸。It is an alternative to forks in Japan. 🍴\
+箸. It is an alternative to forks in Japan. 🍴\
 For example, pick up rice and bring it to your mouth. 🍚
 
 ### 🍣 Sushi
 
-寿司。In Japan, we eat cut fish as it is. 🐟 (In this case it is called sashimi=刺し身)\
+寿司. In Japan, we eat cut fish as it is. 🐟 (In this case it is called sashimi=刺し身)\
 Sushi is made by layering fish fillets and rice.
 
 ### ⛩️ Torii
 
-鳥居。It is located at the entrance of a Japanese shrine (Jinsha=神社).\
+鳥居. It is located at the entrance of a Japanese shrine (Jinsha=神社).\
 Beyond that is God, There is the entrance to the sanctuary.
 
 ### 💾 Floppy disk
