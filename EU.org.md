@@ -74,6 +74,7 @@ ___
 - [🔗 Cloudflare](https://www.cloudflare.com/) - Excludes Cloudflare Pages. May include Cloudflare Workers later
 - Google Sites - `NAME.eu.org` cannot be used. You also need a subdomain. For example `www.NAME.eu.org` (It's the same as the ICANN domain)
 - [🔗 Render](https://render.com/)
+- [🔗 Surge](https://surge.sh/) - Have you ever seen `robots.txt` in `NAME.surge.sh`? EU.org is not subject to that restriction.
 - [🔗 Vercel](https://vercel.com/)
 
 ### GitHub Pages
