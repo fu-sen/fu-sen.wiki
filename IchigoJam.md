@@ -53,3 +53,16 @@ Facebook group `IchigoJam-FAN` is mainly for Japanese:\
 The IchigoJam administrator has a separate `IchigoJam-FAN@en`:\
 🔗 <https://www.facebook.com/groups/ichigojamfan>
 
+___
+
+## IchigoLatte
+
+🔗 <http://ichigolatte.shizentai.jp/>
+
+Do you think BASIC is old? IchigoLatte is your choice. Supports the following languages:
+
+- JavaScript
+- FORTH
+- Ruby
+- Python
+
