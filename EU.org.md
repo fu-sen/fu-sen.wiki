@@ -1,4 +1,4 @@
-https://nic.eu.org/
+🏡 <https://nic.eu.org/>
 
 It's a Free Domain Name (correctly a subdomain) that you can use.
 
