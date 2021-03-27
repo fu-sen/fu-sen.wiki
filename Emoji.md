@@ -6,6 +6,7 @@ I'm very happy that the balloon are in the letters. 🎈😄
 
 ### 💾 Floppy disk
 
+This reading remains the same in Japan: プロッピー ディスク
 It is a storage medium for old personal computers. Dad may know.
 
 ### 📟 Pager
