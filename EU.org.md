@@ -56,7 +56,7 @@ I can teach you a name server service for that.
 [🔗 ClouDNS](https://www.cloudns.net/)\
 [🔗 NS1](https://ns1.com/)
 
-You can also change the name server after registration.
+You can also change the name server after registration.\
 I like [🔗 Cloudflare](https://www.cloudflare.com/). Cloudflare allows you to manage your domain for free and unlimited.
 
 ___
@@ -72,15 +72,12 @@ ___
 ## Available services
 
 - [🔗 Cloudflare](https://www.cloudflare.com/) - Excludes Cloudflare Pages. May include Cloudflare Workers later
+- GitHub Pages - If you don't add any more subdomains, you'll get a mail notification after `git push`.
 - Google Sites - `NAME.eu.org` cannot be used. You also need a subdomain. For example `www.NAME.eu.org` (It's the same as the ICANN domain)
 - [🔗 Render](https://render.com/)
 - [🔗 Surge](https://surge.sh/) - Have you ever seen `robots.txt` in `NAME.surge.sh`? EU.org is not subject to that restriction.
 - [🔗 Vercel](https://vercel.com/)
 
-### GitHub Pages
-
-GitHub Pages may return notifications about nameservers with `git push`. But this can be used.  
-If that's unpleasant, you could consider other web services that work with GitHub.
 
 
 
