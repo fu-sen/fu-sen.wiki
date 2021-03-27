@@ -4,11 +4,25 @@ I'm very happy that the balloon are in the letters. 🎈😄
 
 ## What is this?
 
+### 💾 Floppy disk
+
+It is a storage medium for old personal computers. Dad may know.
+
+### 📟 Pager
+
+In Japan, it is called a Pocket Bell ポケットベル=Poke Bell ポケベル.\
+The service has ended in Japan. I have never had it.
+
+### 🍱 Bento
+
+弁当. Stuffed with food in Japan.\
+Make it at home and carry it around or buy it.
+
 ### 👘 Kimono
 
 着物. Japanese clothes. Currently, Japanese people wear the same clothes as you,\
 (👕👖👗 Shirts, pants, suits or dresses)\
-so they don't wear much.
+so they don't wear much. The opportunity I wear is at the Japanese inn (Ryokan=旅館).
 
 ### 🥢 Hashi
 
@@ -24,10 +38,6 @@ Sushi is made by layering fish fillets and rice.
 
 鳥居. It is located at the entrance of a Japanese shrine (Jinsha=神社).\
 Beyond that is God, There is the entrance to the sanctuary.
-
-### 💾 Floppy disk
-
-It is a storage medium for old personal computers. Dad may know.
 
 ### 💈 barber shop
 
@@ -58,3 +68,4 @@ or you can also see it as a souvenir from the Japanese region.
 ### 🗾 Japan
 
 日本. There are national flags of each country in pictograms, Japan has more terrain. 
+👛🍱📟
