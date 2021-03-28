@@ -1,5 +1,7 @@
-It would be correct to recognize that "Commore VIC-20 and Commore 64 in US, Sinclair ZX80, ZX81 and ZX Spectrum in UK, MSX in Japan".\
-However, in Japan, Family Computer(ファミリーコンピュータ) became a pandemic at the same time. (You know as [NES=Nintendo Entertainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System))\
+It would be correct to recognize that\
+"Commore VIC-20 and Commore 64 in US, Sinclair ZX80, ZX81 and ZX Spectrum in UK, MSX in Japan".\
+However, in Japan, Family Computer(ファミリーコンピュータ) became a pandemic at the same time.\
+(You know as [NES=Nintendo Entertainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System))\
 Therefore, at that time, Japanese children learned to play games, but few children learned to make games.
 
 [🎈🔗 MSX JAPAN▉](https://msxjpn.jimdofree.com/) - 🗾 日本語情報
