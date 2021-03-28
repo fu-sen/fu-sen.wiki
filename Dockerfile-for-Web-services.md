@@ -1,5 +1,4 @@
-You can also use Google Cloud Run.\
-I know other web services, but I couldn't deploy, CLI got an error, and issues were closed without any action. I do not recommend it. Therefore, the service name was hidden.
+You can also use Google Cloud Run.
 
 ## Apache
 
