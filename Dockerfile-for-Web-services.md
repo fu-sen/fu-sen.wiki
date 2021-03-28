@@ -1,8 +1,9 @@
-[🔗 Fly (fly.io)](https://fly.io/)
-
-You can also use Google Cloud Run.
+You can also use Google Cloud Run.\
+I know other web services, but I couldn't deploy, CLI got an error, and issues were closed without any action. I do not recommend it. Therefore, the service name was hidden.
 
 ## Apache
+
+Listen port: 80
 
 🔗 <https://fly.io/blog/fly-friday-flyctl-and-ports/>\
 🔗 <https://fly.io/blog/fly-friday-customizing-with-dockerfiles/>
@@ -12,15 +13,9 @@ FROM httpd:2.4
 COPY ./public_html/ /usr/local/apache2/htdocs/
 ```
 
-This port listens to 80. For example `fly.toml`:
-
-```
-[[services]]
-  internal_port = 80
-  protocol = "tcp"
-```
-
 ## Caddy v2
+
+Listen port: 80
 
 ```
 FROM caddy:alpine
@@ -33,16 +28,9 @@ If you use `Caddyfile`, Add line:
 COPY ./Caddyfile /etc/caddy/Caddyfile
 ```
 
-This port listens to 80. For example `fly.toml`:
-
-```
-[[services]]
-  internal_port = 80
-  protocol = "tcp"
-```
-
 ## Hugo + Caddy v2
 
+Listen port: 80\
 The latest version of Hugo at the time of build is used.
 
 ```
@@ -57,15 +45,9 @@ If you use `Caddyfile`, Add line:
 COPY ./Caddyfile /etc/caddy/Caddyfile
 ```
 
-This port listens to 80. For example `fly.toml`:
-
-```
-[[services]]
-  internal_port = 80
-  protocol = "tcp"
-```
-
 ## MkDocs + Caddy v2
+
+Listen port: 80
 
 ```
 FROM python:3-slim as mkdocs
@@ -90,15 +72,9 @@ mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
 
-This port listens to 80. For example `fly.toml`:
-
-```
-[[services]]
-  internal_port = 80
-  protocol = "tcp"
-```
-
 ## PHP Built-in web server
+
+Listen port: 8080
 
 **Not recommended for public web**
 
@@ -110,6 +86,8 @@ CMD ["php", "-S", "0.0.0.0:8080"]
 ```
 
 ## PHP + Apache
+
+Listen port: 8080
 
 ```
 FROM php:8.0-apache
