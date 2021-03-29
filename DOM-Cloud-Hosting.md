@@ -42,6 +42,47 @@ See also here for Nginx settings:
 
 🔗 <https://github.com/domcloud/dom-nginx>
 
+### Simple HTML
+
+It is recommended to add `root` as the value of` root` will be maintained in future deployments.
+
+```
+root: public_html
+```
+
+### Hugo
+
+For `Hugo 0.82.0`, You can build with the desired Hugo and version:
+
+```
+root: public_html/public
+commands:
+- curl -L https://github.com/gohugoio/hugo/releases/download/v0.82.0/hugo_0.82.0_Linux-64bit.tar.gz -o hugo.tar.gz
+- tar zxvf hugo.tar.gz
+- ./hugo
+```
+
+### MkDocs
+
+I have published a project for this:
+
+🔗 <https://github.com/fu-sen/mkdocs.dom.my.id>
+
+```
+root: public_html/site
+commands:
+- pip install --user -r requirements.txt
+- mkdocs build
+```
+
+Include the pip packages needed for your build in `requirements.txt`, For example:
+
+```
+mkdocs
+mkdocs-bootswatch
+mkdocs-minify-plugin
+```
+
 ___
 
 ## Manual
