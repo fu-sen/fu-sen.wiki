@@ -5,7 +5,7 @@
 
 Why I'm introducing this server:
 
-- You can build many environments for free. Node.js, PHP, Ruby, Python, ...
+- You can build many environments for free. Node.js, PHP, Ruby, Python.
 - You can use MySQL or PostgreSQL. This is also free.
 - This server is located in Digital Ocean Singapore. Access from the Asia region and Australia is especially good.
 
