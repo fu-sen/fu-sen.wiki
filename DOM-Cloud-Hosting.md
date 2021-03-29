@@ -105,8 +105,21 @@ ___
 
 ## SSL
 
-`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt. By default, both https and http are enabled.\
-If you want to force https:
+`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt.\
+If you have problems browsing https:
+
+1. Select the relevant host and select **Login**
+2. Select **Buka Portal** in `Webmin`
+3. When the login screen appears, enter your user name and password, which can be confirmed on the previous screen.
+4. Select **Server Configration - SSL Certificate** in the left sidebar **Virtualmin**
+5. Select the tag **Let's Encrypt**
+6. Select **Request Certificate** and wait for a while
+
+It's the information written here, but in Indonesian:
+
+🔗 <https://panduan.domcloud.id/id/install-ssl.html>
+
+By default, both https and http are enabled. If you want to force https:
 
 ```
 nginx:
