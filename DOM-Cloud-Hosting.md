@@ -98,7 +98,7 @@ ___
 
 ## SSL
 
-`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt. By default, both https and http are enabled.
+`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt. By default, both https and http are enabled.\
 If you want to force https:
 
 ```
