@@ -28,7 +28,8 @@ Unless you can use Indonesian payment methods, we should think that we can only 
 - 15 GB Bandwidth (year, Therefore 1.25GB per month)
 - 1 Database
 
-**This plan is per host (domain).** Not per account.
+**This plan is per host (domain).** Not per account.\
+I've confirmed that the free plan allows you to create up to 5 hosts.
 
 ___
 
