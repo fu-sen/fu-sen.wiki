@@ -46,6 +46,8 @@ See also here for Nginx settings:
 You can back up in advance with ssh or FTP.\
 When running the template, `public_html` is the current directory.
 
+You are free to run commands, for example: You can use DOM Cloud Hosting to build and deploy web publishing to other web services.
+
 ### Simple HTML
 
 It is recommended to add `root` as the value of` root` will be maintained in future deployments.
