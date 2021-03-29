@@ -96,9 +96,12 @@ There is information that can be obtained only here.
 
 ___
 
-## Install SSL
+## SSL
 
-🔗 <https://panduan.domcloud.id/id/install-ssl.html>
+`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt. By default, both https and http are enabled.
+If you want to force https:
 
-Let’s Encrypt can be issued from Virtualmin in Webmin.
-
+```
+nginx:
+  ssl: enforce
+```
