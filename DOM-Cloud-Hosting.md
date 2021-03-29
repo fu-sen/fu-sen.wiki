@@ -72,7 +72,7 @@ commands:
 
 I have published a project for this:
 
-🔗 <https://github.com/fu-sen/mkdocs.dom.my.id>
+🎈🔗 <https://github.com/fu-sen/mkdocs.dom.my.id>
 
 ```
 root: public_html/site
