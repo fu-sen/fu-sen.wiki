@@ -42,7 +42,7 @@ See also here for Nginx settings:
 
 🔗 <https://github.com/domcloud/dom-nginx>
 
-**Running the template will completely remove the contents of `public_html`!**\
+**Running the template will completely delete the contents of `public_html`!**\
 You can back up in advance with ssh or FTP.\
 When running the template, `public_html` is the current directory.
 
