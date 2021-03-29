@@ -36,7 +36,7 @@ ___
 
 ## Search EU.org
 
-🔗 <https://search.net.eu.org/>
+🎈🔗 <https://search.net.eu.org/>
 
 What I made. Refers to WHOIS.
 
@@ -79,7 +79,3 @@ For example `www.NAME.eu.org` (It's the same as the ICANN domain)
 - [🔗 Render](https://render.com/)
 - [🔗 Surge](https://surge.sh/) - Have you ever seen `robots.txt` in `NAME.surge.sh`? EU.org is not subject to that restriction.
 - [🔗 Vercel](https://vercel.com/)
-
-
-
-
