@@ -76,6 +76,5 @@ ___
 - GitHub Pages - If you don't add any more subdomains, you'll get a mail notification after `git push`.
 - Google Sites - `NAME.eu.org` cannot be used. You also need a subdomain.\
 For example `www.NAME.eu.org` (It's the same as the ICANN domain)
-- [🔗 Render](https://render.com/)
 - [🔗 Surge](https://surge.sh/) - Have you ever seen `robots.txt` in `NAME.surge.sh`? EU.org is not subject to that restriction.
 - [🔗 Vercel](https://vercel.com/)
