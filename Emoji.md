@@ -4,6 +4,24 @@ It was adopted by Unicode and is now used around the world. 📱🌏💻
 
 I'm very happy that the balloon are in the letters. 🎈😄
 
+___
+
+## Do Japanese people master emoji?
+
+Japanese people always need an IME (Input method) to input Japanese.
+Some input methods for Japan support emoji:
+
+- [Google 日本語入力](https://www.google.co.jp/ime/) (Windows, macOS, Android)
+- [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) (Currently Android main keyboard app) 
+- [ATOK](https://atok.com/)
+
+For example, you can enter "ふうせん" to convert it to "🎈". (As the same candidate as "風船")
+It is also possible with "ばるーん" (Correctly katakana "バルーン")
+You are close to typing this as `:balloon:`.
+However, Japanese can enter Unicode emoji directly without entering a code.
+
+___
+
 ## What is this?
 
 ### 💾 Floppy disk
