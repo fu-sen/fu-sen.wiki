@@ -18,7 +18,7 @@ Some input methods for Japan support emoji:
 For example, you can enter "ふうせん" to convert it to "🎈". (As the same candidate as "風船")\
 It is also possible with "ばるーん" (Correctly katakana "バルーン")\
 You are close to typing this as `:balloon:`.\
-However, Japanese can enter Unicode emoji directly without entering a code.
+However, Japanese can enter Unicode emoji 🎈 directly without entering a code `:balloon:`.
 
 ___
 
