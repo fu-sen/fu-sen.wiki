@@ -15,9 +15,9 @@ Some input methods for Japan support emoji:
 - [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) (Currently Android main keyboard app) 
 - [ATOK](https://atok.com/)
 
-For example, you can enter "ふうせん" to convert it to "🎈". (As the same candidate as "風船")
-It is also possible with "ばるーん" (Correctly katakana "バルーン")
-You are close to typing this as `:balloon:`.
+For example, you can enter "ふうせん" to convert it to "🎈". (As the same candidate as "風船")\
+It is also possible with "ばるーん" (Correctly katakana "バルーン")\
+You are close to typing this as `:balloon:`.\
 However, Japanese can enter Unicode emoji directly without entering a code.
 
 ___
