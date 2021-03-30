@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/fu-sen/fu-sen/wiki">🖊️ Wiki</a> - 
+  <a href="https://github.com/fu-sen/fu-sen/wiki">📖 Wiki</a> - 
   <a href="https://www.telnetbbsguide.com/bbs/ballon-bbs/">📞 BALLON BBS</a> - 
   <a href="https://www.youtube.com/channel/UCQiHxKF-_ggto59lym0ztoQ"><img height="16" width="16" src="https://cdn.jsdelivr.net/npm/simple-icons@v4/icons/youtube.svg"> YouTube</a> - 
   <a href="https://github.com/fu-sen/fu-sen/discussions">💬 Discussions</a> - 
