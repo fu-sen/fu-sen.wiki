@@ -13,7 +13,7 @@ Some input methods for Japan support emoji:
 
 - [Google 日本語入力](https://www.google.co.jp/ime/) (Windows, macOS, Android)
 - [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) (Currently Android main keyboard app) 
-- [ATOK](https://atok.com/)
+- [ATOK](https://atok.com/) (It is a Japanese input application that has existed since the MS-DOS era)
 - It also seems to support iOS standard input (I haven't used it for a while!)
 
 For example, you can enter "ふうせん" to convert it to "🎈". (As the same candidate as "風船")\
