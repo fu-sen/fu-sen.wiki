@@ -64,8 +64,7 @@ For `Hugo 0.82.0`, You can build with the desired Hugo and version:
 ```
 root: public_html/public
 commands:
-- git submodule init
-- git submodule update
+- git submodule update --init --recursive
 - curl -L https://github.com/gohugoio/hugo/releases/download/v0.82.0/hugo_0.82.0_Linux-64bit.tar.gz -o hugo.tar.gz
 - tar zxvf hugo.tar.gz
 - ./hugo
