@@ -1,3 +1,6 @@
+![IchigoJam S](https://raw.githubusercontent.com/fu-sen/fu-sen/main/images/ichigojam-s.jpg)\
+![IchigoJam BASIC](https://raw.githubusercontent.com/fu-sen/fu-sen/main/images/ichigojam-basic.jpg)
+
 🏡 <https://ichigojam.net/index-en.html>
 
 Ichigo=イチゴ=🍓Strawberry. Apart from that, there is a Japanese reading of "1=Ichi", "5=Go"(not stretch).
