@@ -37,6 +37,12 @@ surge DEPLOY-DIR
 
 When using for the first time, enter your email address and password. Don't forget these!
 
+If you want to deploy HTML files etc. that don't need to be built, In this case you can use `.`:
+
+```
+surge .
+```
+
 I use [🔗 Hugo](https://gohugo.io/), so this is what I always do.
 
 ```
