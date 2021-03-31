@@ -1,4 +1,4 @@
-![.balloon domain sample](https://i.balloon.net.eu.org/fu-sen/balloondomain.jpg)
+![.balloon domain sample](https://raw.githubusercontent.com/fu-sen/fu-sen/main/images/balloon-domain.jpg)
 
 I like balloons.
 
