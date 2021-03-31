@@ -1,6 +1,6 @@
 ## 🎈 BALLOON｜FU-SEN Wiki
 
-![🎈 BALLOON｜FU-SEN](https://i.balloon.net.eu.org/1280x640.jpg)
+![🎈 BALLOON｜FU-SEN](https://raw.githubusercontent.com/fu-sen/fu-sen/main/images/1280x640.jpg)
 
 Projects in the Special repository only use [README](https://github.com/fu-sen/fu-sen). I thought it would be best to create my personal [discussions](https://github.com/fu-sen/fu-sen/discussions) and this wiki.
 
