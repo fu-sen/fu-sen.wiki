@@ -8,10 +8,9 @@ Why I'm introducing this server:
 
 - You can build many environments for free. Node.js, PHP, Ruby, Python.
 - You can use MySQL or PostgreSQL. This is also free.
-- This server is located in Digital Ocean Singapore. Access from the Asia region and Australia is especially good.
+- This server is located in Digital Ocean Singapore and New York.
 
-On the other hand, it is provided by Indonesia, and the free plan is fixed in the `.id` domain.\
-With our use, we would expect to provide servers in the US and Europe.
+New York was added in April 2021! Administrators have begun to support hosting outside Indonesia.
 
 [🎈🔗 DOM Cloud Hosting | ふうせん🎈 FU-SEN](https://balloon.asia/dom-cloud-hosting/) - 日本語情報
 
@@ -31,6 +30,23 @@ Unless you can use Indonesian payment methods, we should think that we can only 
 
 **This plan is per host (domain).** Not per account.\
 I've confirmed that the free plan allows you to create up to 5 hosts.
+
+___
+
+## Server Location
+
+Starting April 2021, we have a choice of servers:
+
+|Server Location|Domain|
+|---------------|------|
+|nyc - New York |SUBDOMAIN.domcloud.io|
+|sga - Singapore|SUBDOMAIN.dom.my.id  |
+
+You should pay attention to the ccTLD search results.\
+However, Google treats `.io` the same as gTLDs. (As you know that GitHub Pages is `NAME.github.io`)\
+Therefore, If you're worried about this option, New York is a safe option.
+
+Singapore can be an option when you are in Asia or Australia.
 
 ___
 
