@@ -1,5 +1,6 @@
-🏡 https://domcloud.id/en/ - English\
-🏡 https://domcloud.id/ - bahasa Indonesia
+🏡 https://domcloud.io/ - English\
+🏡 https://domcloud.id/ - bahasa Indonesia\
+Note: The 2 domains differ by only 1 character!
 
 🔗 https://github.com/domcloud
 
