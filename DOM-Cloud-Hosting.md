@@ -19,7 +19,7 @@ ___
 
 ## Plan
 
-🔗 <https://domcloud.id/en/price>
+🔗 <https://domcloud.io/price>
 
 There are paid plans, but they don't have a means of payment abroad.\
 Unless you can use Indonesian payment methods, we should think that we can only use the free plan at the moment.
