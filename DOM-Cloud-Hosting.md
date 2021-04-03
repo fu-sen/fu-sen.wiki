@@ -23,7 +23,7 @@ ___
 There are paid plans, but they don't have a means of payment abroad.\
 Unless you can use Indonesian payment methods, we should think that we can only use the free plan at the moment.
 
-- Free Domain (`NAME.dom.my.id` only, Custom domain is not available)
+- Free Domain (Custom domain is not available)
 - 256 MB Storage
 - 15 GB Bandwidth (year, Therefore 1.25GB per month)
 - 1 Database
