@@ -168,6 +168,9 @@ This advantage is significant as there are still few hosting and web services th
 4. Log in to Webmin and apply the issued ZeroSSL. and add an automatic update command to cron.
 5. If you use a template, remove the following:
 
+More detailed description:\
+🔗 https://github.com/domcloud/domcloud-io/discussions/6
+
 ```
 features:
 - ssl
