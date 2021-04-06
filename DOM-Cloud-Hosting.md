@@ -87,6 +87,9 @@ commands:
 - ./hugo
 ```
 
+More detailed description:\
+🔗 <https://github.com/domcloud/domcloud-io/discussions/5>
+
 ### MkDocs
 
 I have published a project for this:
@@ -107,6 +110,9 @@ mkdocs
 mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
+
+More detailed description:\
+🔗 <https://github.com/domcloud/domcloud-io/discussions/3>
 
 ___
 
@@ -173,4 +179,4 @@ features:
 ```
 
 More detailed description:\
-🔗 https://github.com/domcloud/domcloud-io/discussions/6
+🔗 <https://github.com/domcloud/domcloud-io/discussions/6>
