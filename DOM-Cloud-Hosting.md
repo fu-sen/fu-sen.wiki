@@ -162,4 +162,13 @@ nginx:
 **With the freedom of DOM Cloud, you can even use ZeroSSL!**\
 This advantage is significant as there are still few hosting and web services that can use ZeroSSL.
 
-Please refer to the link for how to apply ZeroSSL in DOM Cloud.
+1. If you have never used ZeroSSL, select **Get Free SSL** from the [🔗 ZeroSSL](https://zerossl.com/) and register for an account. This email address is required to issue ZeroSSL.
+2. Create a host in [🔗 DOM Cloud](https://portal.domcloud.id/id/login). Of course, you can also use the host you have already created.
+3. Log in to ssh and use [🔗 acme.sh](https://github.com/acmesh-official/acme.sh) to issue ZeroSSL.
+4. Log in to Webmin and apply the issued ZeroSSL. and add an automatic update command to cron.
+5. If you use a template, remove the following:
+
+```
+features:
+- ssl
+```
