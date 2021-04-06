@@ -123,7 +123,18 @@ ___
 
 ## SSL
 
-`SUBDOMAIN.dom.my.id` will automatically issue Let ’s Encrypt.\
+Of course, DOM Cloud supports SSL (TLS).\
+Here are the certificates that can be issued for free, but you can also choose a custom certificate. (for the free plan, too)
+
+### Let's Encrypt
+
+DOM Cloud will automatically publish and update Let's Encrypt if the template has the following settings:
+
+```
+features:
+- ssl
+```
+
 If you have problems browsing https:
 
 1. Select the relevant host and select **Login**
@@ -143,3 +154,12 @@ By default, both https and http are enabled. If you want to force https:
 nginx:
   ssl: enforce
 ```
+
+### ZeroSSL
+
+🔗 https://zerossl.domcloud.io/
+
+**With the freedom of DOM Cloud, you can even use ZeroSSL!**\
+This advantage is significant as there are still few hosting and web services that can use ZeroSSL.
+
+Please refer to the link for how to apply ZeroSSL in DOM Cloud.
