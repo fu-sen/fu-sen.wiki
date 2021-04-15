@@ -163,7 +163,7 @@ nginx:
 
 ### ZeroSSL
 
-🔗 https://zerossl.domcloud.io/
+🔗 https://zerossl-s.dom.my.id/
 
 **With the freedom of DOM Cloud, you can even use ZeroSSL!**\
 This advantage is significant as there are still few hosting and web services that can use ZeroSSL.
