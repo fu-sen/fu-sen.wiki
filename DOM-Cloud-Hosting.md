@@ -116,17 +116,6 @@ More detailed description:\
 
 ___
 
-## Manual
-
-🔗 <https://panduan.domcloud.id/id/>
-
-Although only in Indonesian, we now have an easy translation feature.\
-There is information that can be obtained only here.
-
-🔗 <https://github.com/domcloud/dom-manual>
-
-___
-
 ## SSL
 
 Of course, DOM Cloud supports SSL (TLS).\
@@ -140,19 +129,6 @@ DOM Cloud will automatically publish and update Let's Encrypt if the template ha
 features:
 - ssl
 ```
-
-If you have problems browsing https:
-
-1. Select the relevant host and select **Login**
-2. Select **Buka Portal** in `Webmin`
-3. When the login screen appears, enter your user name and password, which can be confirmed on the previous screen.
-4. Select **Server Configration - SSL Certificate** in the left sidebar **Virtualmin**
-5. Select the tag **Let's Encrypt**
-6. Select **Request Certificate** and wait for a while
-
-It's the information written here, but in Indonesian:
-
-🔗 <https://panduan.domcloud.id/id/install-ssl.html>
 
 By default, both https and http are enabled. If you want to force https:
 
