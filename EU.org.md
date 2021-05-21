@@ -34,20 +34,6 @@ You have several choices instead of `NAME.eu.org`, For example:
 
 ___
 
-## Search EU.org
-
-🎈🔗 <https://search.net.eu.org/>
-
-What I made. Refers to WHOIS.
-
-🔗 <https://whoiz.herokuapp.com/>
-
-This is also useful for searching EU.org. Other services may also be available.
-
-Please note that it is not necessarily registerable as it is WHOIS based.
-
-___
-
 ## Name Server
 
 You need to set up a name server when registering with EU.org. It is not provided by EU.org.\
