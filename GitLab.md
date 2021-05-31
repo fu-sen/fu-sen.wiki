@@ -1,11 +1,12 @@
 All right. That's all my GitLab project. I have long chosen GitHub.
 
 [🔗 BALLOON | FU-SEN | GitHub](https://gitlab.com/xn--ck8h) - xn--ck8h  
+
 If you are familiar with domain names, you will understand the meaning of `xn--ck8h`. 🎈😉
 
-Why I decided to use GitHub?
-GitLab Pages took some time to reflect the deployment. GitHub Pages will be published soon.
-But the real reason is **There were many active projects and peers on GitHub**. 💻😄
+Why I decided to use GitHub?  
+GitLab Pages took some time to reflect the deployment. GitHub Pages will be published soon.  
+But the real reason is **There were many active projects and peers on GitHub**. 💻😄  
 I rarely saw the GitLab project.
 
 Still, there's something I want to share in order to use GitLab.
