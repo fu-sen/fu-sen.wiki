@@ -4,7 +4,8 @@ All right. That's all my GitLab project. I have long chosen GitHub.
 
 If you are familiar with domain names, you will understand the meaning of `xn--ck8h`. 🎈😉
 
-Why I decided to use GitHub?  
+Why I decided to use GitHub? Do I like octopuses and cats better than raccoon dogs?  
+(No, no, I like balloons! 🎈😍 Oh, not...)    
 GitLab Pages took some time to reflect the deployment. GitHub Pages will be published soon.  
 But the real reason is **There were many active projects and peers on GitHub**. 💻😄  
 I rarely saw the GitLab project.
