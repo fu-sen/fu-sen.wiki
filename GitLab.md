@@ -19,7 +19,7 @@ For those who have many projects on GitHub, GitHub Desktop is an ideal choice.
 
 There is only one shared information for you:
 
-**Issue a personal access token instead of a password and enter it.**
+**Issue a "personal access token" and enter it instead of a password.**
 
 If you enter your GitLab password as well as GitHub or BitBucket, it will fail.
 
