@@ -1,6 +1,6 @@
 All right. That's all my GitLab project. I have long chosen GitHub.
 
-[🔗 BALLOON | FU-SEN | GitHub](https://gitlab.com/xn--ck8h) - xn--ck8h  
+[🔗 BALLOON | FU-SEN | GitLab](https://gitlab.com/xn--ck8h) - xn--ck8h  
 
 If you are familiar with domain names, you will understand the meaning of `xn--ck8h`. 🎈😉
 
