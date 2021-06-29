@@ -33,6 +33,15 @@ If you are in Indonesia, DOM Cloud supports a wider variety of payment methods.
 **This plan is per host (domain).** Not per account.\
 I've confirmed that the free plan allows you to create up to 5 hosts.
 
+### Free Plan
+
+**The free plan is valid for 1 month. This can be extended if you need it.**
+You can continue to use it with a free plan as long as you take action.
+
+DOM Cloud will notify you of an email prompting you to extend it, but be aware that it is in Indonesian.
+Or when you log in to the portal, you can extend it immediately when you notice: Select a domain - (Host Status) **Extension** on "Expiry Date" 
+Of course, you can also upgrade your hosting plan. Please wait for the bill to PayPal.
+
 ___
 
 ## Server Location
