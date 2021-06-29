@@ -20,13 +20,15 @@ ___
 
 🔗 <https://domcloud.io/price>
 
-There are paid plans, but they don't have a means of payment abroad.\
-Unless you can use Indonesian payment methods, we should think that we can only use the free plan at the moment.
+**You can really use it for free!** The free plan is:
 
 - Free Domain (Custom domain is not available)
 - 256 MB Storage
 - 15 GB Bandwidth (year, Therefore 1.25GB per month)
 - 1 Database
+
+If you want to use a paid plan, DOM Cloud seems to be preparing to pay with PayPal.\
+If you are in Indonesia, DOM Cloud supports a wider variety of payment methods.
 
 **This plan is per host (domain).** Not per account.\
 I've confirmed that the free plan allows you to create up to 5 hosts.
