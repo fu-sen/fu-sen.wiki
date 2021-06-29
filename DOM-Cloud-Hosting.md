@@ -88,14 +88,14 @@ root: public_html
 
 ### Hugo
 
-For `Hugo 0.83.1`, You can build with the desired Hugo and version:
+For `Hugo 0.84.2`, You can build with the desired Hugo and version:
 
 ```
 root: public_html/public
 commands:
 - git submodule update --init --recursive
 - curl -sS https://webinstall.dev/webi | bash
-- webi hugo@0.83.1
+- webi hugo@0.84.2
 - hugo
 ```
 
